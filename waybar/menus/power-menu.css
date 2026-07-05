@@ -1,0 +1,34 @@
+/* Estilo general del menú emergente */
+menu {
+    background-color: rgba(30, 30, 46, 0.95); /* Fondo oscuro semitransparente */
+    border-radius: 12px;
+    border: 1px solid #444455;
+    padding: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 14px;
+}
+
+/* Elementos individuales (Suspender, Apagar, etc.) */
+menuitem {
+    background-color: transparent;
+    color: #cdd6f4; /* Texto claro */
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin: 2px 0;
+    transition: all 0.2s ease;
+}
+
+/* Efecto al pasar el mouse */
+menuitem:hover {
+    background-color: #f53c3c; /* Rojo para acciones críticas */
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Separador */
+separator {
+    background-color: #555566;
+    margin: 4px 10px;
+    min-height: 1px;
+}   
